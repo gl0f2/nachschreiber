@@ -23,15 +23,11 @@ Manuell ausgeschlossen:
 
 ✓ Dienstag einsetzbar: 60
 ✓ Freitag einsetzbar:  59
-✓ Prüfliste: C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\output\einsatzmoeglichkeiten.csv
+✓ Prüfliste: \\iserv.mpg-nt.de\home\PythonProjekte\Nachschreiber-Verwaltung\output\einsatzmoeglichkeiten.csv
 
 ✓ Vorjahres-Einsätze eingelesen: 90
 ✓ Aktuelle Lehrkräfte mit Vorjahreszuordnung: 71
 ✓ Neu oder nicht automatisch zugeordnet:      16
-
-Falls eine Person noch im Kollegium ist, trage sie in
-C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\data\vorjahres_zuordnung.json
-als  "Vorjahresname": "AKTUELLES_KÜRZEL"  ein.
 
 Plansperre
 ----------
@@ -47,12 +43,19 @@ Planänderungen
 ✓ Termin entfällt: 2027-07-20
 ✓ Termin entfällt: 2027-07-23
 ✓ Termin entfällt: 2027-07-27
+
 ✓ Tausch: ABR 2027-07-02 ↔ FRI 2027-02-05
 ✓ Tausch: BÜ 2026-11-20 ↔ SHI 2027-05-11
 ✓ Tausch: BÜ 2027-07-09 ↔ ZEU 2027-03-23
 ✓ Tausch: ABR 2026-11-03 ↔ SBE 2026-11-06
+✓ Tausch: FY 2026-12-18 ↔ ANT 2026-12-04
+✓ Tausch: WM 2026-11-27 ↔ SAß 2027-03-19
+
 ✓ Ersetzung: REUT → LSCHM am 2027-03-05
+✓ Ersetzung: KATZ → SAIT am 2026-12-01
+
 ✓ Intern ausgeplant: REUT, VOM
+
 ✓ Fairness-Gutschrift: HEN (entfallener Termin 2026-12-08)
 ✓ Fairness-Gutschrift: SCHO (entfallener Termin 2027-05-07)
 ✓ Fairness-Gutschrift: KLP (entfallener Termin 2027-07-16)
@@ -66,9 +69,9 @@ Planänderungen
 Datumsgenaue Planungsdiagnose
 -----------------------------
 Pool insgesamt:                 87
-Mindestens einmal eingesetzt:   73
-Nicht eingesetzt:               14
-Mehrfach eingesetzt:            8
+Mindestens einmal eingesetzt:   72
+Nicht eingesetzt:               15
+Mehrfach eingesetzt:            9
 Dreimal oder öfter eingesetzt:  0
 
 Nicht eingesetzte / freigestellte Lehrkräfte und Zahl konkreter möglicher Termine:
@@ -78,6 +81,7 @@ Nicht eingesetzte / freigestellte Lehrkräfte und Zahl konkreter möglicher Term
   GRK      Sabine Garke                   | Di 30 | Fr 26
   HAG      Benjamin Hagelstein            | Di 30 | Fr 13
   HEN      Dorothea Henning               | Di 30 | Fr 26
+  KATZ     Maren Katz                     | Di 30 | Fr  0
   KOCH     Marius Koch                    | Di  0 | Fr  0
   MAI      Oliver Maile                   | Di 30 | Fr 26
   MH       Andrea Mayer-Haas              | Di  0 | Fr  0
@@ -96,6 +100,7 @@ Mehrfach eingesetzte Lehrkräfte:
   GND      Heidi Grandy                   2x
   LAS      Klaus Laski                    2x
   REY      Corinna Reyhing-Kreppenhofer   2x
+  SAIT     Johanna Saitz                  2x
   TRZ      Janina Terzi                   2x
 
 Einsätze mit 5 oder mehr Stunden Wartezeit: 7
@@ -107,7 +112,7 @@ Einsätze mit 5 oder mehr Stunden Wartezeit: 7
   2027-06-08 Di A  DB       Claudia Daub (6 Std.)
   2027-06-18 Fr B  HÜ       Sarah Hütten (5 Std.)
 
-✓ Eingefrorener Grundplan: C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\data\plan.json
-✓ Aktueller Plan:           C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\data\plan_aktuell.json
-✓ HTML: C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\output\nachschreiber.html
-✓ PDF-Aushang: C:\Users\c.johrend\PycharmProjects\Nachschreiber_0.8.7\output\nachschreiber_aushang.pdf
+✓ Eingefrorener Grundplan: \\iserv.mpg-nt.de\home\PythonProjekte\Nachschreiber-Verwaltung\data\plan.json
+✓ Aktueller Plan:           \\iserv.mpg-nt.de\home\PythonProjekte\Nachschreiber-Verwaltung\data\plan_aktuell.json
+✓ HTML: \\iserv.mpg-nt.de\home\PythonProjekte\Nachschreiber-Verwaltung\output\nachschreiber.html
+✓ PDF-Aushang: \\iserv.mpg-nt.de\home\PythonProjekte\Nachschreiber-Verwaltung\output\nachschreiber_aushang.pdf
